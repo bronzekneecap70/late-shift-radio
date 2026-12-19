@@ -93,6 +93,7 @@ class Deck {
   resume() { try { if (this.key) this.player.playVideo(); } catch (e) {} }
   stop() { try { this.player.stopVideo(); } catch (e) {} this.key = null; S.media.delete(this); }
   cue(id) { this.errorCode = 0; this.state = -1; this.player.cueVideoById({ videoId: id, startSeconds: 0 }); }
+  load(id) { this.errorCode = 0; this.state = -1; this.player.loadVideoById({ videoId: id, startSeconds: 0 }); }
 }
 const decks = [new Deck("deckA"), new Deck("deckB")];
 let deckTurn = 0;
@@ -116,14 +117,15 @@ function introFor(key) {
 async function startSong(key, deck, vol, gen) {
   for (const id of songIds(key)) {
     if (gen !== S.gen) throw ABORT;
-    deck.key = key; deck.cue(id); deck.setVol(vol);
+    deck.key = key; deck.setVol(vol);
+    if (S.playing) deck.load(id); else deck.cue(id);
+    deck.setVol(vol);
     S.media.add(deck);
-    if (S.playing) deck.player.playVideo();
     let waited = 0, ok = false;
     try {
       await untilDt((dt) => {
         waited += dt;
-        if (deck.state !== YT.PlayerState.PLAYING && S.playing && waited > 1 && deck.state !== YT.PlayerState.BUFFERING) deck.player.playVideo();
+        if (S.playing && waited > 3 && (deck.state === YT.PlayerState.CUED || deck.state === YT.PlayerState.PAUSED)) deck.player.playVideo();
         if (deck.errorCode) return true;
         if (deck.state === YT.PlayerState.PLAYING) { ok = true; return true; }
         return waited > 12;
@@ -394,7 +396,7 @@ async function toolCheckAll() {
     $("tool-status").textContent = `Checking ${s.title}…`;
     let found = null;
     for (const id of s.video_ids) {
-      deck.cue(id); deck.player.playVideo();
+      deck.load(id);
       let w = 0;
       await untilDt((dt) => (w += dt) > 10 || deck.errorCode || deck.state === YT.PlayerState.PLAYING, gen).catch(() => {});
       if (deck.state === YT.PlayerState.PLAYING && !deck.errorCode) { found = id; break; }
