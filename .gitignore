@@ -1,0 +1,9 @@
+.env
+*.env
+!.env.example
+voice_cache/
+samples/
+raw/
+preview/
+__pycache__/
+*_log.txt

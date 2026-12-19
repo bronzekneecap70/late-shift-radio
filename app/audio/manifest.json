@@ -1,0 +1,98 @@
+{
+  "talk_open": {
+    "file": "audio/talk_open.mp3",
+    "sec": 33.754
+  },
+  "talk_after_chattahoochee": {
+    "file": "audio/talk_after_chattahoochee.mp3",
+    "sec": 19.007
+  },
+  "talk_after_how_do_i_live": {
+    "file": "audio/talk_after_how_do_i_live.mp3",
+    "sec": 18.926
+  },
+  "talk_after_strawberry_wine": {
+    "file": "audio/talk_after_strawberry_wine.mp3",
+    "sec": 10.01
+  },
+  "talk_request_teresa": {
+    "file": "audio/talk_request_teresa.mp3",
+    "sec": 33.495
+  },
+  "talk_after_its_your_love": {
+    "file": "audio/talk_after_its_your_love.mp3",
+    "sec": 14.911
+  },
+  "talk_after_amazed": {
+    "file": "audio/talk_after_amazed.mp3",
+    "sec": 39.696
+  },
+  "talk_winner_darlene": {
+    "file": "audio/talk_winner_darlene.mp3",
+    "sec": 28.795
+  },
+  "talk_midnight": {
+    "file": "audio/talk_midnight.mp3",
+    "sec": 49.278
+  },
+  "talk_after_my_maria": {
+    "file": "audio/talk_after_my_maria.mp3",
+    "sec": 9.602
+  },
+  "talk_call_earl": {
+    "file": "audio/talk_call_earl.mp3",
+    "sec": 23.222
+  },
+  "talk_after_every_light": {
+    "file": "audio/talk_after_every_light.mp3",
+    "sec": 21.944
+  },
+  "talk_dedication": {
+    "file": "audio/talk_dedication.mp3",
+    "sec": 6.341
+  },
+  "talk_request_monica": {
+    "file": "audio/talk_request_monica.mp3",
+    "sec": 23.512
+  },
+  "talk_call_linda": {
+    "file": "audio/talk_call_linda.mp3",
+    "sec": 35.037
+  },
+  "talk_last_call": {
+    "file": "audio/talk_last_call.mp3",
+    "sec": 18.914
+  },
+  "talk_sign_off": {
+    "file": "audio/talk_sign_off.mp3",
+    "sec": 31.111
+  },
+  "spot_hardins": {
+    "file": "audio/spot_hardins.mp3",
+    "sec": 23.063
+  },
+  "spot_catfish": {
+    "file": "audio/spot_catfish.mp3",
+    "sec": 18.14
+  },
+  "sweeper_sw1": {
+    "file": "audio/sweeper_sw1.mp3",
+    "sec": 4.271
+  },
+  "sweeper_sw2": {
+    "file": "audio/sweeper_sw2.mp3",
+    "sec": 2.924
+  },
+  "sweeper_sw3": {
+    "file": "audio/sweeper_sw3.mp3",
+    "sec": 5.293
+  },
+  "sweeper_sw4": {
+    "file": "audio/sweeper_sw4.mp3",
+    "sec": 2.739
+  },
+  "jingle": {
+    "file": "audio/jingle.mp3",
+    "sec": 4.2
+  }
+}

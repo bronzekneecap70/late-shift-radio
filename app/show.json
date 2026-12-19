@@ -1,0 +1,1008 @@
+{
+  "station": "98.3 The Pine",
+  "show": "The Late Shift with Ray Dean",
+  "show_night": "Friday, October 27, 2000",
+  "start_clock": "11:02 PM",
+  "tts": {
+    "model_id": "eleven_multilingual_v2",
+    "output_format": "mp3_44100_128"
+  },
+  "voices": {
+    "ray": {
+      "name": "Ray Dean",
+      "chain": "dj",
+      "settings": {
+        "stability": 0.4,
+        "similarity_boost": 0.8,
+        "style": 0.3,
+        "use_speaker_boost": true,
+        "speed": 0.94
+      }
+    },
+    "announcer": {
+      "name": "Pine Announcer",
+      "chain": "announcer",
+      "settings": {
+        "stability": 0.55,
+        "similarity_boost": 0.85,
+        "style": 0.45,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      }
+    },
+    "commercial": {
+      "name": "Pine Commercial",
+      "chain": "commercial",
+      "settings": {
+        "stability": 0.3,
+        "similarity_boost": 0.8,
+        "style": 0.6,
+        "use_speaker_boost": true,
+        "speed": 1.08
+      }
+    },
+    "teresa": {
+      "name": "Caller Teresa",
+      "chain": "phone",
+      "settings": {
+        "stability": 0.35,
+        "similarity_boost": 0.75,
+        "style": 0.4,
+        "use_speaker_boost": true
+      }
+    },
+    "darlene": {
+      "name": "Caller Darlene",
+      "chain": "phone",
+      "settings": {
+        "stability": 0.25,
+        "similarity_boost": 0.75,
+        "style": 0.7,
+        "use_speaker_boost": true
+      }
+    },
+    "earl": {
+      "name": "Caller Earl",
+      "chain": "phone",
+      "settings": {
+        "stability": 0.35,
+        "similarity_boost": 0.75,
+        "style": 0.5,
+        "use_speaker_boost": true
+      }
+    },
+    "monica": {
+      "name": "Caller Monica",
+      "chain": "phone",
+      "settings": {
+        "stability": 0.45,
+        "similarity_boost": 0.75,
+        "style": 0.3,
+        "use_speaker_boost": true
+      }
+    },
+    "linda": {
+      "name": "Caller Linda",
+      "chain": "phone",
+      "settings": {
+        "stability": 0.35,
+        "similarity_boost": 0.75,
+        "style": 0.45,
+        "use_speaker_boost": true
+      }
+    },
+    "linda_husband": {
+      "name": "Eric",
+      "chain": "phone_far",
+      "settings": {
+        "stability": 0.35,
+        "similarity_boost": 0.75,
+        "style": 0.5,
+        "use_speaker_boost": true
+      }
+    },
+    "lacey": {
+      "name": "Lacey Rhodes",
+      "chain": "dj",
+      "settings": {
+        "stability": 0.38,
+        "similarity_boost": 0.8,
+        "style": 0.4,
+        "use_speaker_boost": true,
+        "speed": 0.98
+      }
+    }
+  },
+  "sample_candidates": {
+    "ray": [
+      "Ray Dean",
+      "Brian",
+      "Bill"
+    ],
+    "lacey": [
+      "Lacey Rhodes",
+      "Sarah",
+      "Jessica"
+    ],
+    "announcer": [
+      "Pine Announcer",
+      "Brian"
+    ],
+    "commercial": [
+      "Pine Commercial",
+      "Chris"
+    ]
+  },
+  "sample_text": {
+    "ray": "Well... good evening, Middle Georgia. It's just after eleven o'clock, and you're on the Late Shift. I'm Ray Dean. The coffee's hot, and the phone lines are open.",
+    "announcer": "Ninety-eight point three... The Pine. Georgia's country night.",
+    "commercial": "Hey Perry! Is that truck making a noise? Get on down to Hardin's Tire and Lube!",
+    "lacey": "Lovely? Ray Dean, you are just saying that because I brought the coffee. Hey, y'all. It's Lacey, and I'll be here all night to keep him out of trouble."
+  },
+  "songs": {
+    "chattahoochee": {
+      "artist": "Alan Jackson",
+      "title": "Chattahoochee",
+      "year": 1993,
+      "intro_sec": null,
+      "video_ids": [
+        "V9dkylrNq1g",
+        "9kkDgx01aHc",
+        "JW5UEW2kYvc"
+      ],
+      "intro_checked": false
+    },
+    "how_do_i_live": {
+      "artist": "Trisha Yearwood",
+      "title": "How Do I Live",
+      "year": 1997,
+      "intro_sec": null,
+      "video_ids": [
+        "4Qj8VHm2LlM",
+        "Rcy6hNthQaA",
+        "x0sQyPZgpk0"
+      ],
+      "intro_checked": false
+    },
+    "strawberry_wine": {
+      "artist": "Deana Carter",
+      "title": "Strawberry Wine",
+      "year": 1996,
+      "intro_sec": null,
+      "video_ids": [
+        "1ZIaXOyfgM4",
+        "OVlhD7HZm7Q",
+        "Up06CryWQpE"
+      ],
+      "intro_checked": false
+    },
+    "aint_my_truck": {
+      "artist": "Rhett Akins",
+      "title": "That Ain't My Truck",
+      "year": 1995,
+      "intro_sec": null,
+      "video_ids": [
+        "7C7oPYEqTz4",
+        "O65j5FLEixY",
+        "J4IGwZc6Tpk"
+      ],
+      "intro_checked": false
+    },
+    "its_your_love": {
+      "artist": "Tim McGraw & Faith Hill",
+      "title": "It's Your Love",
+      "year": 1997,
+      "intro_sec": null,
+      "video_ids": [
+        "k_2hnD8OQKI",
+        "gFXbm377hRA",
+        "jT0fiG0hoCQ"
+      ],
+      "intro_checked": false
+    },
+    "amazed": {
+      "artist": "Lonestar",
+      "title": "Amazed",
+      "year": 1999,
+      "intro_sec": null,
+      "video_ids": [
+        "tz0R6KSwZdo",
+        "1AEtRKmp59c",
+        "VtEYDhU2wtg"
+      ],
+      "intro_checked": false
+    },
+    "best_of_intentions": {
+      "artist": "Travis Tritt",
+      "title": "Best of Intentions",
+      "year": 2000,
+      "intro_sec": null,
+      "video_ids": [
+        "tVfJm76cCK4"
+      ],
+      "intro_checked": false
+    },
+    "whatever_comes_first": {
+      "artist": "Sons of the Desert",
+      "title": "Whatever Comes First",
+      "year": 1997,
+      "intro_sec": null,
+      "video_ids": [
+        "ikq7sU0XgHc",
+        "bR7vmm7Gndg"
+      ],
+      "intro_checked": false
+    },
+    "my_maria": {
+      "artist": "Brooks & Dunn",
+      "title": "My Maria",
+      "year": 1996,
+      "intro_sec": null,
+      "video_ids": [
+        "u6_p707JjS8",
+        "gPoICeX33vY",
+        "2LsALe9x55M"
+      ],
+      "intro_checked": false
+    },
+    "carrying_your_love": {
+      "artist": "George Strait",
+      "title": "Carrying Your Love with Me",
+      "year": 1997,
+      "intro_sec": null,
+      "video_ids": [
+        "3YW3W5RPV-0",
+        "XZ3uh6Hg3U0",
+        "Q7PQoe4zinQ"
+      ],
+      "intro_checked": false
+    },
+    "how_forever_feels": {
+      "artist": "Kenny Chesney",
+      "title": "How Forever Feels",
+      "year": 1999,
+      "intro_sec": null,
+      "video_ids": [
+        "vM1Ct8wUKoQ",
+        "VH180sAMsUU"
+      ],
+      "intro_checked": false
+    },
+    "every_light": {
+      "artist": "Trace Adkins",
+      "title": "Every Light in the House",
+      "year": 1996,
+      "intro_sec": null,
+      "video_ids": [
+        "QbxlSni7e_M",
+        "FE-lTKOcGfs",
+        "B1uTGsGl0oE"
+      ],
+      "intro_checked": false
+    },
+    "right_on_the_money": {
+      "artist": "Alan Jackson",
+      "title": "Right on the Money",
+      "year": 1998,
+      "intro_sec": null,
+      "video_ids": [
+        "xJy_aC1FmQI",
+        "DOZ69ownecs",
+        "QwATLBWbOHw"
+      ],
+      "intro_checked": false
+    },
+    "wish_you_were_here": {
+      "artist": "Mark Wills",
+      "title": "Wish You Were Here",
+      "year": 1999,
+      "intro_sec": null,
+      "video_ids": [
+        "nHxpsQ9-QG0",
+        "NZaejP4l9Hs",
+        "ku2Fp_c5iyg"
+      ],
+      "intro_checked": false
+    },
+    "smoke_rings": {
+      "artist": "Gary Allan",
+      "title": "Smoke Rings in the Dark",
+      "year": 1999,
+      "intro_sec": null,
+      "video_ids": [
+        "ybfjghN-BTI",
+        "8XsBxhakjGU"
+      ],
+      "intro_checked": false
+    },
+    "this_kiss": {
+      "artist": "Faith Hill",
+      "title": "This Kiss",
+      "year": 1998,
+      "intro_sec": null,
+      "video_ids": [
+        "F1JMH70M32Q",
+        "71BVeBY1Ob0"
+      ],
+      "intro_checked": false
+    },
+    "wanna_fall_in_love": {
+      "artist": "Lila McCann",
+      "title": "I Wanna Fall in Love",
+      "year": 1997,
+      "intro_sec": null,
+      "video_ids": [
+        "Zb1QkBYoxQ4",
+        "WNvfRgWtlw8"
+      ],
+      "intro_checked": false
+    },
+    "little_bitty": {
+      "artist": "Alan Jackson",
+      "title": "Little Bitty",
+      "year": 1996,
+      "intro_sec": null,
+      "video_ids": [
+        "FSkeWs7kEio",
+        "ckqR0Obzz8g",
+        "VC4F_3o0Tv4"
+      ],
+      "intro_checked": false
+    },
+    "i_hope_you_dance": {
+      "artist": "Lee Ann Womack",
+      "title": "I Hope You Dance",
+      "year": 2000,
+      "intro_sec": null,
+      "video_ids": [
+        "7rWFt7b1feY",
+        "uZ1eoeRbec4",
+        "qAx2QTB_msM"
+      ],
+      "intro_checked": false
+    }
+  },
+  "talk": {
+    "open": {
+      "clock": "11:02 PM",
+      "lines": [
+        [
+          "ray",
+          "Well... good evening, Middle Georgia. It's just after eleven o'clock on a Friday night, and you're on the Late Shift."
+        ],
+        [
+          "ray",
+          "I'm Ray Dean. The coffee's hot, the phone lines are open... and sitting across from me, as always, is the lovely Lacey Rhodes."
+        ],
+        [
+          "lacey",
+          "Lovely? Ray Dean, you're just saying that 'cause I brought the coffee. Hey, y'all. I'll be here all night to keep him out of trouble."
+        ],
+        [
+          "ray",
+          "Now, if you're driving I-75 tonight... if you're working the night shift... or if you just can't sleep... pull up a chair. Stay a while."
+        ],
+        [
+          "ray",
+          "Here's a Newnan boy. Alan Jackson."
+        ]
+      ]
+    },
+    "after_chattahoochee": {
+      "lines": [
+        [
+          "ray",
+          "Alan Jackson. Singing about the river that runs right through our back yard."
+        ],
+        [
+          "ray",
+          "Y'all, I've lost three fishing lures in that river. And one good pair of boots."
+        ],
+        [
+          "lacey",
+          "And your dignity, Ray. I was there."
+        ],
+        [
+          "ray",
+          "We don't talk about that. Alright. Up next, a lady from Monticello who sings it better than anybody."
+        ]
+      ]
+    },
+    "after_how_do_i_live": {
+      "lines": [
+        [
+          "ray",
+          "Trisha Yearwood. That one came off the Con Air soundtrack. Nicolas Cage, a plane full of convicts... and the prettiest song you ever heard. Only in Hollywood."
+        ],
+        [
+          "ray",
+          "It's still the most requested song on this show. Here's one for anybody whose first love started at a summer cabin."
+        ]
+      ]
+    },
+    "after_strawberry_wine": {
+      "lines": [
+        [
+          "ray",
+          "Deana Carter. Mm. Strawberry wine, and a summer you'll never get back."
+        ],
+        [
+          "ray",
+          "Here's a Valdosta boy you don't hear enough of anymore. Rhett Akins."
+        ]
+      ]
+    },
+    "request_teresa": {
+      "clock": "11:30 PM",
+      "lines": [
+        [
+          "ray",
+          "Ninety-eight point three, The Pine. Let's go to the phones. Late Shift, you're on the air."
+        ],
+        [
+          "teresa",
+          "Hey, Ray! This is Teresa, down in Warner Robins."
+        ],
+        [
+          "ray",
+          "Hey there, Teresa. What can I play for you tonight?"
+        ],
+        [
+          "teresa",
+          "Well, my husband Danny drives a truck, and he's somewhere up around Birmingham tonight. He always has y'all on. Could you play It's Your Love? That's our song."
+        ],
+        [
+          "ray",
+          "Teresa... is that your final answer?"
+        ],
+        [
+          "teresa",
+          "Ha! That's my final answer, Regis."
+        ],
+        [
+          "ray",
+          "You got it. Danny, this one's from Teresa. She says drive safe... and come home."
+        ]
+      ]
+    },
+    "after_its_your_love": {
+      "lines": [
+        [
+          "ray",
+          "Tim and Faith. Real-life husband and wife, and you can hear it."
+        ],
+        [
+          "ray",
+          "Hey, if you're up late on the computer, waiting on that dial-up to connect... you know the sound. Turn that squealing down, and turn us up."
+        ],
+        [
+          "ray",
+          "Let's keep the love songs going."
+        ]
+      ]
+    },
+    "after_amazed": {
+      "lines": [
+        [
+          "ray",
+          "Lonestar. That one went all the way to number one on the pop chart, too. Not bad for four boys from Texas."
+        ],
+        [
+          "ray",
+          "Lacey, you got sports for us?"
+        ],
+        [
+          "lacey",
+          "I do. The Yankees won it all last night. They beat the Mets in five games. Subway Series, New York against New York."
+        ],
+        [
+          "ray",
+          "I'd rather it was the Braves."
+        ],
+        [
+          "lacey",
+          "We all would, honey. But we don't talk about October around here. Too soon."
+        ],
+        [
+          "ray",
+          "Alright, listen up. I've got two tickets to the Pine Fall Jamboree, Saturday, November eleventh, at the Macon City Auditorium. Caller number nine on the Pine Line wins 'em."
+        ],
+        [
+          "lacey",
+          "That's eight hundred, nine eight three, P-I-N-E. Go!"
+        ],
+        [
+          "ray",
+          "Here's a Marietta boy while you dial."
+        ]
+      ]
+    },
+    "winner_darlene": {
+      "lines": [
+        [
+          "ray",
+          "Travis Tritt. Alright, Pine Line, who's this?"
+        ],
+        [
+          "darlene",
+          "Hi! Is this... am I caller nine?"
+        ],
+        [
+          "ray",
+          "You are caller number nine! You just won two tickets to the Pine Fall Jamboree!"
+        ],
+        [
+          "darlene",
+          "Oh my word! Ray, I never win anything! I'm Darlene, from Byron! My sister is gonna die!"
+        ],
+        [
+          "ray",
+          "Well, tell her to hang on, Darlene, 'cause she's going with you. Stay on the line, and we'll get your information."
+        ],
+        [
+          "ray",
+          "Congratulations to Darlene in Byron. Here's a group out of Texas that should've been a whole lot bigger. Sons of the Desert."
+        ]
+      ]
+    },
+    "midnight": {
+      "clock": "12:00 AM",
+      "lines": [
+        [
+          "ray",
+          "It's midnight in the Peach State. This is ninety-eight point three, The Pine, and this is the Late Shift. Lacey's got the news."
+        ],
+        [
+          "lacey",
+          "Thank you, Ray. Here's your Late Shift news at midnight."
+        ],
+        [
+          "lacey",
+          "That new PlayStation 2 came out yesterday, and stores from Macon to Atlanta sold out in a few hours. Some folks camped out all night in the parking lot."
+        ],
+        [
+          "lacey",
+          "Next week, the first crew is going up to live on the new International Space Station. One American and two Russians. They'll stay up there for months."
+        ],
+        [
+          "ray",
+          "Months? I can't stay in the truck for two hours."
+        ],
+        [
+          "lacey",
+          "And at the movies, Meet the Parents is still packing theaters, and Remember the Titans is still making grown men cry."
+        ],
+        [
+          "lacey",
+          "Your weather: forty-one degrees in Macon, clear skies, and a little frost on the windshield by morning. So find your scraper."
+        ],
+        [
+          "ray",
+          "Thank you, Lacey. Let's pick it up a little bit."
+        ]
+      ]
+    },
+    "after_my_maria": {
+      "lines": [
+        [
+          "ray",
+          "Ronnie Dunn, hitting the high notes. I tried that in the truck one time, and the dog jumped out the window."
+        ],
+        [
+          "lacey",
+          "Smart dog."
+        ],
+        [
+          "ray",
+          "Wake up, truckers. Here's George."
+        ]
+      ]
+    },
+    "call_earl": {
+      "lines": [
+        [
+          "ray",
+          "The King of Country. Pine Line, you're on the Late Shift."
+        ],
+        [
+          "earl",
+          "Ray! It's Earl! I'm parked at the Waffle House up in Forsyth, and I had George turned all the way up!"
+        ],
+        [
+          "ray",
+          "Earl, I believe I heard you from here. What're you eating?"
+        ],
+        [
+          "earl",
+          "Hash browns, scattered, smothered, and covered. And a pecan waffle. And I want some Kenny Chesney."
+        ],
+        [
+          "ray",
+          "Save me a waffle, buddy. Drive safe."
+        ],
+        [
+          "ray",
+          "Here's Kenny, for Earl in Forsyth."
+        ]
+      ]
+    },
+    "after_every_light": {
+      "lines": [
+        [
+          "ray",
+          "Trace Adkins. Big voice out of Louisiana."
+        ],
+        [
+          "lacey",
+          "Ray, did you see Talladega a couple weeks back?"
+        ],
+        [
+          "ray",
+          "Did I see it? I stood up in my living room and yelled at the TV."
+        ],
+        [
+          "lacey",
+          "Dale Earnhardt was way back in the pack with just a few laps left. Eighteenth place. And he drove all the way up to first and won the whole thing."
+        ],
+        [
+          "ray",
+          "The Intimidator, y'all. Here's some more Alan."
+        ]
+      ]
+    },
+    "dedication": {
+      "clock": "12:40 AM",
+      "lines": [
+        [
+          "ray",
+          "It's twenty to one."
+        ],
+        [
+          "ray",
+          "This next one goes out to everybody who misses somebody tonight. You know who you are."
+        ]
+      ]
+    },
+    "request_monica": {
+      "lines": [
+        [
+          "ray",
+          "Mark Wills. Gets me every time. Pine Line, go ahead."
+        ],
+        [
+          "monica",
+          "Hey, Ray. It's Monica, in Milledgeville. I work nights at the hospital, and I'm on my break. Could you play some Gary Allan? Anything. He gets me through the shift."
+        ],
+        [
+          "ray",
+          "Monica, I've got just the one. Thank you for taking care of folks tonight."
+        ],
+        [
+          "ray",
+          "Here's a California boy who sings like he grew up right down the road. Gary Allan. This one's made for after midnight."
+        ]
+      ]
+    },
+    "call_linda": {
+      "lines": [
+        [
+          "ray",
+          "Faith Hill. Pine Line, you're on the air."
+        ],
+        [
+          "linda",
+          "Ray, it's Linda, in Perry. We just got home from Remember the Titans, and my husband cried through the whole thing."
+        ],
+        [
+          "linda_husband",
+          "It was allergies!"
+        ],
+        [
+          "linda",
+          "Allergies. In October."
+        ],
+        [
+          "lacey",
+          "Linda, I cried too, and I'll say so. That movie gets everybody."
+        ],
+        [
+          "ray",
+          "Sure it was allergies, buddy. Sure it was. Linda, stay on the line. We're sending y'all dinner for two at the Big Pine Catfish House. He can cry into the hush puppies."
+        ],
+        [
+          "ray",
+          "Here's one more love song for the late crowd. Lila McCann."
+        ]
+      ]
+    },
+    "last_call": {
+      "clock": "1:15 AM",
+      "lines": [
+        [
+          "ray",
+          "It's a quarter after one."
+        ],
+        [
+          "lacey",
+          "My nephew stood in line six hours for one of those PlayStations, and they ran out two people in front of him."
+        ],
+        [
+          "ray",
+          "See, that's why I stick with the radio. It never sells out."
+        ],
+        [
+          "ray",
+          "If you're still with us, you're our kind of people. Here's one more from Alan... and then one to send you off to sleep."
+        ]
+      ]
+    },
+    "sign_off": {
+      "lines": [
+        [
+          "ray",
+          "That's Lee Ann Womack... and that's the Late Shift for tonight."
+        ],
+        [
+          "lacey",
+          "Thank you for keeping us company, y'all. Get home safe."
+        ],
+        [
+          "ray",
+          "And hug somebody. Hey, Lacey... remember last New Year's? Half of Georgia bought a generator and forty cans of Vienna sausages for Y2K."
+        ],
+        [
+          "lacey",
+          "Ray, you bought two generators."
+        ],
+        [
+          "ray",
+          "Well, the lights stayed on. So if you've still got the sausages... you've got breakfast."
+        ],
+        [
+          "ray",
+          "We'll see you tomorrow night at eleven. For Lacey Rhodes, I'm Ray Dean, on ninety-eight point three, The Pine."
+        ],
+        [
+          "lacey",
+          "Good night, Georgia."
+        ]
+      ]
+    }
+  },
+  "commercials": {
+    "hardins": {
+      "title": "Hardin's Tire & Lube",
+      "lines": [
+        [
+          "commercial",
+          "Hey, Perry! Is that truck making a noise? You know the one! Get on down to Hardin's Tire and Lube on Main Street!"
+        ],
+        [
+          "commercial",
+          "Oil change, tire rotation, and a free cup of coffee while you wait! Ten minutes, in and out!"
+        ],
+        [
+          "commercial",
+          "And this weekend only, buy three tires, and get the fourth one for one dollar!"
+        ],
+        [
+          "commercial",
+          "Hardin's Tire and Lube, in Perry. We treat your truck like family. Better than family, really!"
+        ]
+      ]
+    },
+    "catfish": {
+      "title": "Big Pine Catfish House",
+      "lines": [
+        [
+          "commercial",
+          "Hungry? Big Pine Catfish House on Highway Forty-One is open late on Fridays!"
+        ],
+        [
+          "commercial",
+          "All-you-can-eat catfish, hush puppies, coleslaw, and the sweetest tea in Middle Georgia!"
+        ],
+        [
+          "commercial",
+          "Bring the whole family! Bring the church group! Bring your cousin Earl!"
+        ],
+        [
+          "commercial",
+          "Big Pine Catfish House, on Highway Forty-One. Come hungry... leave happy!"
+        ]
+      ]
+    }
+  },
+  "sweepers": {
+    "sw1": [
+      [
+        "announcer",
+        "Ninety-eight point three, The Pine... Georgia's country night."
+      ]
+    ],
+    "sw2": [
+      [
+        "announcer",
+        "The Late Shift... with Ray Dean."
+      ]
+    ],
+    "sw3": [
+      [
+        "announcer",
+        "Ninety-eight point three, The Pine. More country, all night long."
+      ]
+    ],
+    "sw4": [
+      [
+        "announcer",
+        "The Pine... keeping Middle Georgia company."
+      ]
+    ]
+  },
+  "jingle": {
+    "voice": [
+      [
+        "announcer",
+        "Ninety-eight point three... The Pine."
+      ]
+    ],
+    "sting": "assets/sting.wav"
+  },
+  "rundown": [
+    {
+      "talk": "open",
+      "over": "next_intro"
+    },
+    {
+      "song": "chattahoochee"
+    },
+    {
+      "talk": "after_chattahoochee",
+      "over": "both"
+    },
+    {
+      "song": "how_do_i_live"
+    },
+    {
+      "talk": "after_how_do_i_live",
+      "over": "both"
+    },
+    {
+      "song": "strawberry_wine"
+    },
+    {
+      "talk": "after_strawberry_wine",
+      "over": "both"
+    },
+    {
+      "song": "aint_my_truck"
+    },
+    {
+      "jingle": true
+    },
+    {
+      "commercial": "hardins"
+    },
+    {
+      "commercial": "catfish"
+    },
+    {
+      "talk": "request_teresa",
+      "over": "next_intro"
+    },
+    {
+      "song": "its_your_love"
+    },
+    {
+      "talk": "after_its_your_love",
+      "over": "both"
+    },
+    {
+      "song": "amazed"
+    },
+    {
+      "talk": "after_amazed",
+      "over": "both"
+    },
+    {
+      "song": "best_of_intentions"
+    },
+    {
+      "talk": "winner_darlene",
+      "over": "both"
+    },
+    {
+      "song": "whatever_comes_first"
+    },
+    {
+      "jingle": true
+    },
+    {
+      "commercial": "catfish"
+    },
+    {
+      "commercial": "hardins"
+    },
+    {
+      "talk": "midnight",
+      "over": "next_intro"
+    },
+    {
+      "song": "my_maria"
+    },
+    {
+      "talk": "after_my_maria",
+      "over": "both"
+    },
+    {
+      "song": "carrying_your_love"
+    },
+    {
+      "talk": "call_earl",
+      "over": "both"
+    },
+    {
+      "song": "how_forever_feels"
+    },
+    {
+      "sweeper": "sw1"
+    },
+    {
+      "song": "every_light"
+    },
+    {
+      "talk": "after_every_light",
+      "over": "both"
+    },
+    {
+      "song": "right_on_the_money"
+    },
+    {
+      "talk": "dedication",
+      "over": "next_intro"
+    },
+    {
+      "song": "wish_you_were_here"
+    },
+    {
+      "talk": "request_monica",
+      "over": "both"
+    },
+    {
+      "song": "smoke_rings"
+    },
+    {
+      "sweeper": "sw2"
+    },
+    {
+      "song": "this_kiss"
+    },
+    {
+      "talk": "call_linda",
+      "over": "both"
+    },
+    {
+      "song": "wanna_fall_in_love"
+    },
+    {
+      "jingle": true
+    },
+    {
+      "talk": "last_call",
+      "over": "next_intro"
+    },
+    {
+      "song": "little_bitty"
+    },
+    {
+      "sweeper": "sw3"
+    },
+    {
+      "song": "i_hope_you_dance"
+    },
+    {
+      "talk": "sign_off",
+      "over": "prev_end"
+    }
+  ]
+}
