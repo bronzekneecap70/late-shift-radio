@@ -5,7 +5,8 @@
   "start_clock": "11:02 PM",
   "tts": {
     "model_id": "eleven_multilingual_v2",
-    "output_format": "mp3_44100_128"
+    "output_format": "mp3_44100_128",
+    "dialogue_model": "eleven_v3"
   },
   "voices": {
     "ray": {
@@ -15,8 +16,7 @@
         "stability": 0.4,
         "similarity_boost": 0.8,
         "style": 0.3,
-        "use_speaker_boost": true,
-        "speed": 0.94
+        "use_speaker_boost": true
       }
     },
     "announcer": {
@@ -368,23 +368,29 @@
       "lines": [
         [
           "ray",
-          "Well... good evening, Middle Georgia. It's just after eleven o'clock on a Friday night, and you're on the Late Shift."
-        ],
-        [
-          "ray",
-          "I'm Ray Dean. The coffee's hot, the phone lines are open... and sitting across from me, as always, is the lovely Lacey Rhodes."
+          "[warmly] Well... good evening, Middle Georgia. It's, uh, just after eleven o'clock on a Friday night, and you're on the Late Shift. I'm Ray Dean. Coffee's hot, phone lines are open, and sittin' across from me, as always, is the lovely Lacey Rhodes."
         ],
         [
           "lacey",
-          "Lovely? Ray Dean, you're just saying that 'cause I brought the coffee. Hey, y'all. I'll be here all night to keep him out of trouble."
+          "[laughs] Lovely. Ray Dean, you only say that 'cause I brought the coffee."
         ],
         [
           "ray",
-          "Now, if you're driving I-75 tonight... if you're working the night shift... or if you just can't sleep... pull up a chair. Stay a while."
+          "[chuckles] Guilty."
+        ],
+        [
+          "lacey",
+          "Hey, y'all. I'll be here all night. Somebody's gotta keep him out of trouble."
         ],
         [
           "ray",
-          "Here's a Newnan boy. Alan Jackson."
+          "Now, if you're drivin' I-75 tonight... if you're workin' the night shift... or if you just plain can't sleep... pull up a chair. Stay a while. Here's a Newnan boy. Alan Jackson."
+        ]
+      ],
+      "sfx": [
+        [
+          "mug",
+          "start"
         ]
       ]
     },
@@ -392,19 +398,15 @@
       "lines": [
         [
           "ray",
-          "Alan Jackson. Singing about the river that runs right through our back yard."
-        ],
-        [
-          "ray",
-          "Y'all, I've lost three fishing lures in that river. And one good pair of boots."
+          "Alan Jackson, singin' about the river that runs right through our back yard. Y'know, I've lost three fishin' lures in that river. And one good pair of boots."
         ],
         [
           "lacey",
-          "And your dignity, Ray. I was there."
+          "[teasing] And your dignity. I was there."
         ],
         [
           "ray",
-          "We don't talk about that. Alright. Up next, a lady from Monticello who sings it better than anybody."
+          "[chuckles] We do not talk about that. Alright... up next, a lady from Monticello who sings it better than anybody."
         ]
       ]
     },
@@ -412,19 +414,37 @@
       "lines": [
         [
           "ray",
-          "Trisha Yearwood. That one came off the Con Air soundtrack. Nicolas Cage, a plane full of convicts... and the prettiest song you ever heard. Only in Hollywood."
+          "Trisha Yearwood. Now that one came off the Con Air soundtrack. Nicolas Cage, a whole plane full of convicts..."
+        ],
+        [
+          "lacey",
+          "...and the prettiest song you ever heard."
         ],
         [
           "ray",
-          "It's still the most requested song on this show. Here's one for anybody whose first love started at a summer cabin."
+          "Only in Hollywood. Still the most requested song on this show, too. Here's one for anybody whose first love started at a summer cabin."
+        ]
+      ],
+      "sfx": [
+        [
+          "chair",
+          "start"
         ]
       ]
     },
     "after_strawberry_wine": {
       "lines": [
         [
+          "lacey",
+          "[sighs] Mm. Deana Carter. Strawberry wine and a summer you're never gettin' back."
+        ],
+        [
           "ray",
-          "Deana Carter. Mm. Strawberry wine, and a summer you'll never get back."
+          "You alright over there?"
+        ],
+        [
+          "lacey",
+          "[laughs] I'm fine. Play the next one."
         ],
         [
           "ray",
@@ -441,23 +461,23 @@
         ],
         [
           "teresa",
-          "Hey, Ray! This is Teresa, down in Warner Robins."
+          "Hey, Ray! Um, this is Teresa, down in Warner Robins."
         ],
         [
           "ray",
-          "Hey there, Teresa. What can I play for you tonight?"
+          "Hey there, Teresa. What can we play for you tonight?"
         ],
         [
           "teresa",
-          "Well, my husband Danny drives a truck, and he's somewhere up around Birmingham tonight. He always has y'all on. Could you play It's Your Love? That's our song."
+          "Well, my husband Danny drives a truck, and he's somewhere up around Birmingham tonight. He always has y'all on. Could you play It's Your Love? That's, uh... that's our song."
         ],
         [
           "ray",
-          "Teresa... is that your final answer?"
+          "[playfully] Teresa... is that your final answer?"
         ],
         [
           "teresa",
-          "Ha! That's my final answer, Regis."
+          "[laughs] That's my final answer, Regis."
         ],
         [
           "ray",
@@ -469,15 +489,23 @@
       "lines": [
         [
           "ray",
-          "Tim and Faith. Real-life husband and wife, and you can hear it."
+          "Tim and Faith. Real-life husband and wife, and, boy, you can hear it."
+        ],
+        [
+          "lacey",
+          "Mm-hm. Hey, if you're up late on the computer, waitin' on that dial-up to connect... y'all know the sound."
         ],
         [
           "ray",
-          "Hey, if you're up late on the computer, waiting on that dial-up to connect... you know the sound. Turn that squealing down, and turn us up."
+          "[imitating a modem] Eeeee-shhhhh."
+        ],
+        [
+          "lacey",
+          "[laughs] Yeah, that. Turn it down, and turn us up."
         ],
         [
           "ray",
-          "Let's keep the love songs going."
+          "Let's keep the love songs goin'."
         ]
       ]
     },
@@ -485,27 +513,23 @@
       "lines": [
         [
           "ray",
-          "Lonestar. That one went all the way to number one on the pop chart, too. Not bad for four boys from Texas."
-        ],
-        [
-          "ray",
-          "Lacey, you got sports for us?"
+          "Lonestar. That one went all the way to number one on the pop chart, too. Not bad for four boys from Texas. Lacey, you got sports for us?"
         ],
         [
           "lacey",
-          "I do. The Yankees won it all last night. They beat the Mets in five games. Subway Series, New York against New York."
+          "I do. The Yankees won it all last night. Beat the Mets in five games. Subway Series. New York against New York."
         ],
         [
           "ray",
-          "I'd rather it was the Braves."
+          "I'd, uh... I'd rather it was the Braves."
         ],
         [
           "lacey",
-          "We all would, honey. But we don't talk about October around here. Too soon."
+          "[sighs] We all would, honey. But we don't talk about October around here."
         ],
         [
           "ray",
-          "Alright, listen up. I've got two tickets to the Pine Fall Jamboree, Saturday, November eleventh, at the Macon City Auditorium. Caller number nine on the Pine Line wins 'em."
+          "Too soon. Alright, listen up. I've got two tickets to the Pine Fall Jamboree, Saturday, November eleventh, at the Macon City Auditorium. Caller number nine on the Pine Line wins 'em."
         ],
         [
           "lacey",
@@ -525,23 +549,23 @@
         ],
         [
           "darlene",
-          "Hi! Is this... am I caller nine?"
+          "[breathless] Hi! Is this... am I caller nine?"
         ],
         [
           "ray",
-          "You are caller number nine! You just won two tickets to the Pine Fall Jamboree!"
+          "[excited] You are caller number nine! You just won two tickets to the Pine Fall Jamboree!"
         ],
         [
           "darlene",
-          "Oh my word! Ray, I never win anything! I'm Darlene, from Byron! My sister is gonna die!"
+          "[squeals] Oh my word! Ray, I never win anything! I'm Darlene, from Byron! My sister is gonna die!"
+        ],
+        [
+          "lacey",
+          "[laughs] Darlene, tell your sister to hang on."
         ],
         [
           "ray",
-          "Well, tell her to hang on, Darlene, 'cause she's going with you. Stay on the line, and we'll get your information."
-        ],
-        [
-          "ray",
-          "Congratulations to Darlene in Byron. Here's a group out of Texas that should've been a whole lot bigger. Sons of the Desert."
+          "She's goin' with you. Stay on the line, and we'll get your information. Congratulations to Darlene in Byron. Here's a group out of Texas that should've been a whole lot bigger. Sons of the Desert."
         ]
       ]
     },
@@ -554,31 +578,33 @@
         ],
         [
           "lacey",
-          "Thank you, Ray. Here's your Late Shift news at midnight."
-        ],
-        [
-          "lacey",
-          "That new PlayStation 2 came out yesterday, and stores from Macon to Atlanta sold out in a few hours. Some folks camped out all night in the parking lot."
-        ],
-        [
-          "lacey",
-          "Next week, the first crew is going up to live on the new International Space Station. One American and two Russians. They'll stay up there for months."
+          "Thank you, Ray. Here's your Late Shift news at midnight. That new PlayStation 2 came out yesterday, and stores from Macon to Atlanta sold out in a few hours. Some folks camped out all night in the parking lot."
         ],
         [
           "ray",
-          "Months? I can't stay in the truck for two hours."
+          "In October?"
         ],
         [
           "lacey",
-          "And at the movies, Meet the Parents is still packing theaters, and Remember the Titans is still making grown men cry."
-        ],
-        [
-          "lacey",
-          "Your weather: forty-one degrees in Macon, clear skies, and a little frost on the windshield by morning. So find your scraper."
+          "In October. Next week, the first crew goes up to live on the new International Space Station. One American and two Russians. They'll stay up there for months."
         ],
         [
           "ray",
-          "Thank you, Lacey. Let's pick it up a little bit."
+          "Months. I can't stay in the truck for two hours."
+        ],
+        [
+          "lacey",
+          "[laughs] I know. At the movies, Meet the Parents is still packin' 'em in, and Remember the Titans is still makin' grown men cry. And your weather: forty-one degrees in Macon, clear skies, and a little frost on the windshield by mornin'. So find your scraper."
+        ],
+        [
+          "ray",
+          "Thank you, Lacey. Let's, uh, pick it up a little bit."
+        ]
+      ],
+      "sfx": [
+        [
+          "paper",
+          "start"
         ]
       ]
     },
@@ -586,15 +612,15 @@
       "lines": [
         [
           "ray",
-          "Ronnie Dunn, hitting the high notes. I tried that in the truck one time, and the dog jumped out the window."
+          "Ronnie Dunn, hittin' the high notes. I tried that in the truck one time, and the dog jumped out the window."
         ],
         [
           "lacey",
-          "Smart dog."
+          "[dryly] Smart dog."
         ],
         [
           "ray",
-          "Wake up, truckers. Here's George."
+          "[laughs] Wake up, truckers. Here's George."
         ]
       ]
     },
@@ -606,23 +632,23 @@
         ],
         [
           "earl",
-          "Ray! It's Earl! I'm parked at the Waffle House up in Forsyth, and I had George turned all the way up!"
+          "[laughs] Ray! It's Earl! I'm parked at the Waffle House up in Forsyth, and I had George turned all the way up!"
         ],
         [
           "ray",
-          "Earl, I believe I heard you from here. What're you eating?"
+          "Earl, I believe I heard you from here. What're you eatin'?"
         ],
         [
           "earl",
-          "Hash browns, scattered, smothered, and covered. And a pecan waffle. And I want some Kenny Chesney."
+          "Hash browns. Scattered, smothered, and covered. And a pecan waffle. And, uh, I want some Kenny Chesney."
+        ],
+        [
+          "lacey",
+          "Save Ray a waffle, Earl."
         ],
         [
           "ray",
-          "Save me a waffle, buddy. Drive safe."
-        ],
-        [
-          "ray",
-          "Here's Kenny, for Earl in Forsyth."
+          "Save me a waffle, buddy. Drive safe. Here's Kenny, for Earl in Forsyth."
         ]
       ]
     },
@@ -630,7 +656,7 @@
       "lines": [
         [
           "ray",
-          "Trace Adkins. Big voice out of Louisiana."
+          "Trace Adkins. Big voice outta Louisiana."
         ],
         [
           "lacey",
@@ -638,7 +664,7 @@
         ],
         [
           "ray",
-          "Did I see it? I stood up in my living room and yelled at the TV."
+          "Did I see it? I stood up in my livin' room and hollered at the TV."
         ],
         [
           "lacey",
@@ -647,6 +673,12 @@
         [
           "ray",
           "The Intimidator, y'all. Here's some more Alan."
+        ]
+      ],
+      "sfx": [
+        [
+          "chair",
+          "start"
         ]
       ]
     },
@@ -659,7 +691,7 @@
         ],
         [
           "ray",
-          "This next one goes out to everybody who misses somebody tonight. You know who you are."
+          "[softly] This next one goes out to everybody who misses somebody tonight. You know who you are."
         ]
       ]
     },
@@ -671,15 +703,15 @@
         ],
         [
           "monica",
-          "Hey, Ray. It's Monica, in Milledgeville. I work nights at the hospital, and I'm on my break. Could you play some Gary Allan? Anything. He gets me through the shift."
+          "Hey, Ray. It's Monica, in Milledgeville. I work nights at the hospital, and I'm on my break. Could you play some Gary Allan? Anything. He, um... he gets me through the shift."
+        ],
+        [
+          "lacey",
+          "Aw. Monica, thank you for takin' care of folks tonight."
         ],
         [
           "ray",
-          "Monica, I've got just the one. Thank you for taking care of folks tonight."
-        ],
-        [
-          "ray",
-          "Here's a California boy who sings like he grew up right down the road. Gary Allan. This one's made for after midnight."
+          "Monica, I've got just the one. Here's a California boy who sings like he grew up right down the road. Gary Allan. This one's made for after midnight."
         ]
       ]
     },
@@ -695,11 +727,11 @@
         ],
         [
           "linda_husband",
-          "It was allergies!"
+          "[shouting from across the room] It was allergies!"
         ],
         [
           "linda",
-          "Allergies. In October."
+          "[deadpan] Allergies. In October."
         ],
         [
           "lacey",
@@ -707,11 +739,7 @@
         ],
         [
           "ray",
-          "Sure it was allergies, buddy. Sure it was. Linda, stay on the line. We're sending y'all dinner for two at the Big Pine Catfish House. He can cry into the hush puppies."
-        ],
-        [
-          "ray",
-          "Here's one more love song for the late crowd. Lila McCann."
+          "[laughs] Sure it was allergies, buddy. Sure it was. Linda, stay on the line. We're sendin' y'all dinner for two at the Big Pine Catfish House. He can cry into the hush puppies. Here's one more love song for the late crowd. Lila McCann."
         ]
       ]
     },
@@ -724,15 +752,17 @@
         ],
         [
           "lacey",
-          "My nephew stood in line six hours for one of those PlayStations, and they ran out two people in front of him."
+          "[laughs] My nephew stood in line six hours for one of those PlayStations, and they ran out two people in front of him."
         ],
         [
           "ray",
-          "See, that's why I stick with the radio. It never sells out."
-        ],
+          "See, that's why I stick with the radio. It never sells out. If you're still with us, you're our kind of people. Here's one more from Alan... and then one to send you off to sleep."
+        ]
+      ],
+      "sfx": [
         [
-          "ray",
-          "If you're still with us, you're our kind of people. Here's one more from Alan... and then one to send you off to sleep."
+          "mug",
+          "start"
         ]
       ]
     },
@@ -744,27 +774,23 @@
         ],
         [
           "lacey",
-          "Thank you for keeping us company, y'all. Get home safe."
+          "Thank you for keepin' us company, y'all. Get home safe."
         ],
         [
           "ray",
-          "And hug somebody. Hey, Lacey... remember last New Year's? Half of Georgia bought a generator and forty cans of Vienna sausages for Y2K."
+          "And hug somebody. Hey, Lacey, remember last New Year's? Half of Georgia bought a generator and forty cans of Vienna sausages for Y2K."
         ],
         [
           "lacey",
-          "Ray, you bought two generators."
+          "[laughs] Ray, you bought two generators."
         ],
         [
           "ray",
-          "Well, the lights stayed on. So if you've still got the sausages... you've got breakfast."
-        ],
-        [
-          "ray",
-          "We'll see you tomorrow night at eleven. For Lacey Rhodes, I'm Ray Dean, on ninety-eight point three, The Pine."
+          "Well... the lights stayed on. So if you've still got the sausages, you've got breakfast. We'll see y'all tomorrow night at eleven. For Lacey Rhodes, I'm Ray Dean, on ninety-eight point three, The Pine."
         ],
         [
           "lacey",
-          "Good night, Georgia."
+          "[softly] Good night, Georgia."
         ]
       ]
     }
@@ -1004,5 +1030,44 @@
       "talk": "sign_off",
       "over": "prev_end"
     }
-  ]
+  ],
+  "sound_design": {
+    "beds": [
+      {
+        "name": "bed1",
+        "prompt": "Instrumental radio talk bed, late-night 1990s country radio. Soft acoustic guitar fingerpicking, gentle pedal steel swells, light brushed snare, warm upright bass, about 76 BPM, mellow and relaxed, steady volume, no build-ups, no drum fills, no vocals.",
+        "sec": 93
+      },
+      {
+        "name": "bed2",
+        "prompt": "Instrumental background music bed for a country radio DJ, 1998 Nashville sound. Clean Telecaster guitar with light tremolo, soft fiddle pads, brushed drums, warm bass, about 84 BPM, laid-back and steady, no solos, no vocals.",
+        "sec": 93
+      },
+      {
+        "name": "bed3",
+        "prompt": "Quiet instrumental after-midnight country music bed. Slow acoustic guitar and pedal steel, soft piano notes, no drums, about 66 BPM, calm, warm, steady, no vocals.",
+        "sec": 93
+      }
+    ],
+    "bed_model": "music_v2_5",
+    "sfx": {
+      "mug": {
+        "prompt": "A ceramic coffee mug set down on a wooden desk, close microphone, dry small room",
+        "sec": 1.2
+      },
+      "chair": {
+        "prompt": "One short creak of an old office chair, quiet small room, close microphone",
+        "sec": 1.0
+      },
+      "paper": {
+        "prompt": "A single sheet of paper picked up and rustled on a desk, close microphone, quiet room",
+        "sec": 1.2
+      },
+      "pickup": {
+        "prompt": "Telephone line picked up in a 1990s radio studio, short click and brief line hiss",
+        "sec": 0.7
+      }
+    },
+    "room_tone_db": -50
+  }
 }

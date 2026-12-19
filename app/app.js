@@ -10,6 +10,7 @@ const DUCK_VOL = 20;        // song volume under the DJ (percent)
 const RAMP_SEC = 1.5;       // song comes up to 100% over this time when the DJ stops
 const POST_GAP = 0.3;       // DJ stops this many seconds before the vocals ("hitting the post")
 const ABORT = Symbol("abort");
+const BED_VOL = 0.22;       // music bed level under the DJ (0..1)
 
 const $ = (id) => document.getElementById(id);
 const store = {
@@ -67,6 +68,43 @@ function fade(deck, to, sec, gen, then) {
     if (k >= 1) { S.tickers.delete(f); if (then) then(); }
   };
   S.tickers.add(f);
+}
+
+/** Fade an Audio element's volume (does not block). */
+function fadeAudio(a, to, sec, gen, then) {
+  const from = a.volume; let t = 0;
+  const f = (dt) => {
+    if (gen !== S.gen) { S.tickers.delete(f); return; }
+    if (!S.playing) return;
+    t += dt;
+    const k = sec <= 0 ? 1 : Math.min(1, t / sec);
+    try { a.volume = Math.max(0, Math.min(1, from + (to - from) * k)); } catch (e) {}
+    if (k >= 1) { S.tickers.delete(f); if (then) then(); }
+  };
+  S.tickers.add(f);
+}
+
+/* ---------------- music beds under the talk ---------------- */
+let bedTurn = 0;
+function makeBed(gen) {
+  const beds = S.manifest.beds;
+  if (!beds || !beds.length || !store.get("beds", true)) return { start() {}, stop() {} };
+  const m = beds[bedTurn++ % beds.length];
+  const a = new Audio(m.file); a.loop = true; a.volume = 0; a.preload = "auto";
+  let on = false;
+  return {
+    start() {
+      if (on || gen !== S.gen) return; on = true;
+      S.media.add(a);
+      try { a.currentTime = Math.random() * Math.max(0, m.sec - 30); } catch (e) {}
+      const p = a.play(); if (p && p.catch) p.catch(() => {});
+      fadeAudio(a, BED_VOL, 2.0, gen);
+    },
+    stop(sec = 1.5) {
+      if (!on) return; on = false;
+      fadeAudio(a, 0, sec, gen, () => { a.pause(); S.media.delete(a); });
+    },
+  };
 }
 
 /* ---------------- YouTube decks ---------------- */
@@ -222,22 +260,24 @@ async function runTalk(it, ctx, next, gen) {
   const overPrev = it.over === "both" || it.over === "prev_end";
   const overNext = (it.over === "both" || it.over === "next_intro") && next && next.song;
   const tail = ctx.tail;
+  const bed = makeBed(gen);
 
   if (tail) {
     if (overPrev) {
       fade(tail, DUCK_VOL, 1.0, gen, () => {
         const left = Math.max(0.5, tail.dur() - tail.time());
-        fade(tail, 0, left, gen, () => tail.stop());
+        fade(tail, 0, left, gen, () => { tail.stop(); bed.start(); });
       });
     } else {
       fade(tail, 0, 1.2, gen, () => tail.stop());
       await sleep(0.6, gen);
+      bed.start();
     }
-  }
+  } else bed.start();
   showNow("ON THE AIR", t.clock ? `Ray Dean & Lacey Rhodes · ${t.clock}` : "Ray Dean & Lacey Rhodes");
   setMediaSession("The Late Shift", "Ray Dean & Lacey Rhodes");
 
-  if (!overNext) { await playClip(a, gen); return {}; }
+  if (!overNext) { await playClip(a, gen); bed.stop(1.2); return {}; }
 
   // Talk-up: start the next song under the DJ so the DJ ends just before the vocals.
   const key = next.song;
@@ -249,12 +289,14 @@ async function runTalk(it, ctx, next, gen) {
     const startAt = Math.max(0, a.dur - intro + POST_GAP);
     if (tail && tail === deck) { /* never reuse the deck that is still fading */ }
     await until(() => a.currentTime >= startAt || a.ended, gen);
+    bed.stop(2.0);
     pre.started = await startSong(key, deck, DUCK_VOL, gen);
     // YouTube needs a moment to start. Move the song forward by that delay so the DJ still hits the post.
     const late = a.currentTime - startAt;
     if (pre.started && late > 0.4 && !a.ended) { try { deck.player.seekTo(late, true); } catch (e) {} }
   }
   await done;
+  bed.stop(1.0);
   if (pre.started) fade(deck, 100, RAMP_SEC, gen);
   return { pre };
 }
@@ -430,6 +472,8 @@ async function boot() {
   $("night").onclick = (e) => { if (e.target.id === "night" || e.target.classList.contains("night-exit")) document.body.classList.remove("night"); };
   const h = $("opt-hiss"); h.checked = store.get("hiss", true);
   h.onchange = () => { store.set("hiss", h.checked); if (h.checked && S.playing) startHiss(); else pauseHiss(); };
+  const bd = $("opt-bed"); bd.checked = store.get("beds", true);
+  bd.onchange = () => store.set("beds", bd.checked);
   $("btn-tools").onclick = openTools; $("tool-close").onclick = closeTools;
   $("tool-play").onclick = toolPlay; $("tool-mark").onclick = toolMark;
   $("tool-export-btn").onclick = toolExport; $("tool-check").onclick = toolCheckAll;

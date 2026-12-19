@@ -1,5 +1,5 @@
 /* Service worker: the app works offline except the YouTube songs. Voice audio is cached after first play. */
-const VERSION = "pine-v3";
+const VERSION = "pine-v4";
 const SHELL = ["./", "index.html", "app.js", "manifest.webmanifest", "assets/hiss.mp3", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => {
